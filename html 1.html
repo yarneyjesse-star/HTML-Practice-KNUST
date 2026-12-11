@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Me | Jesse Macsai Yarney</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="hrml1.css">''
+  
+</head>
+<body>
+  <header>
+    <h1>Jesse Macsai Yarney</h1>
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#links">Links</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About me</h2>
+      <!-- PHOTO-->
+      <img src="c:\Users\User\Downloads\2026033759 (2).jpg"
+       alt="My Photo"
+       width="220"
+       height="320">
+      <p>I am a first-year student at the Kwame Nkrumah University of Science and Technology (KNUST).
+  I am currently pursuing a degree in <strong>Computer Engineering</strong>.</p>
+    </section>
+
+    <section id="hobbies">
+      <h2>Hobbies</h2>
+      <ul>
+        <li>Playing badminton</li>
+        <li>Playing basketball</li>
+        <li>Debating and spoken word</li>
+      </ul>
+    </section>
+
+    <section id="goals">
+      <h2>Goals</h2>
+      <!-- GOAL: replace this sentence with what you want to build -->
+      <p>I want to build useful websites for small businesses in my community.</p>
+    </section>
+
+    <section id="timetable">
+       <h2>Weekly timetable</h2>
+  <div class="table-wrap">
+    <table class="timetable" border="1">
+      <caption>My first-semester timetable </caption>
+      <thead>
+        <tr>
+          <th scope="col">Period</th>
+          <th scope="col">Monday</th>
+          <th scope="col">Tuesday</th>
+          <th scope="col">Wednesday</th>
+          <th scope="col">Thursday</th>
+          <th scope="col">Friday</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">8:00–8:55</th>
+          <td></td>
+          <td class="slot" rowspan="2"><strong>ME 159</strong><br>NEB-TF</td>
+          <td class="slot" rowspan="4"><strong>COE 153 (lab)</strong><br>Lab 8:00–12:25</td>
+          <td></td>
+          <td class="slot" rowspan="2"><strong>CE 155</strong><br>ENG AUDIT</td>
+        </tr>
+        <tr>
+          <th scope="row">9:00–9:55</th>
+          <td></td>
+          <td></td>
+        </tr>
+        <tr>
+          <th scope="row">10:30–11:25</th>
+          <td class="slot" rowspan="2"><strong>COE 181</strong><br>NEB-GF</td>
+          <td class="slot" rowspan="2"><strong>ME 161</strong><br>NEB-TF</td>
+          <td></td>
+          <td class="slot" rowspan="2"><strong>ME 159</strong><br>NEB-TF</td>
+        </tr>
+        <tr>
+          <th scope="row">11:30–12:25</th>
+          <td></td>
+        </tr>
+        <tr class="break-row"><td colspan="6">Midday break</td></tr>
+        <tr>
+          <th scope="row">13:00–13:55</th>
+          <td></td>
+          <td class="slot" rowspan="6"><strong>COE 153</strong><br>Lecture NEB-TF 13:00–14:55, then lab 15:00–18:55</td>
+          <td class="slot" rowspan="4"><strong>COE 153 (lab)</strong><br>Lab 13:00–16:55</td>
+          <td class="slot" rowspan="2"><strong>MATH 151 B</strong><br>NEB-SF</td>
+          <td></td>
+        </tr>
+        <tr>
+          <th scope="row">14:00–14:55</th>
+          <td></td>
+          <td class="slot" rowspan="1"><strong>ME 161</strong><br>VSLA</td>
+        </tr>
+        <tr>
+          <th scope="row">15:00–15:55</th>
+          <td></td>
+          <td class="slot" rowspan="1"><strong>COE 181</strong><br>NEB-SF</td>
+          <td></td>
+        </tr>
+        <tr>
+          <th scope="row">16:00–16:55</th>
+          <td class="slot" rowspan="2"><strong>ENGL 157</strong><br>ENG AUDIT</td>
+          <td></td>
+          <td></td>
+        </tr>
+        <tr>
+          <th scope="row">17:00–17:55</th>
+          <td class="slot" rowspan="2"><strong>MATH 151 A</strong><br>NEB-GF</td>
+          <td></td>
+          <td></td>
+        </tr>
+        <tr>
+          <th scope="row">18:00–18:55</th>
+          <td></td>
+          <td></td>
+          <td></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p>COE 181 Applied Electricity, ENGL 157 Communication Skills I, ME 159 Technical Drawing, ME 161 Basic Mechanics, COE 153 Engineering Technology (lab), MATH 151 A and B Algebra, CE 155 Environmental Studies.</p>
+    </section>
+
+    <section id="links">
+      <h2>Links</h2>
+      <ul>
+        <!-- PUT YOUR GITHUB LINK HERE: after you create your GitHub account, replace your-username in the GitHub link (and in the LinkedIn link if you make one) -->
+        <li><a href="https://github.com/me50/yarneyjesse-star" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/your-username" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact me</h2>
+      <form action="#" method="post">
+        <p>
+          <label for="name">Name</label><br>
+          <input type="text" id="name" name="name" placeholder="Jesse Yarney" required>
+        </p>
+        <p>
+          <label for="email">Email</label><br>
+          <input type="email" id="email" name="email" placeholder="abcd@gmail.com" required>
+        </p>
+        
+        <p>
+          <label for="message">Message</label><br>
+          <textarea id="message" name="message" rows="5" placeholder="Your message here..."></textarea>
+        </p>
+        <button type="submit">Send message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Jesse Macsai Yarney</p>
+  </footer>
+</body>
+</html>
